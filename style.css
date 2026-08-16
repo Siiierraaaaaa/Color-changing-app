@@ -1,0 +1,19 @@
+#body{
+    background-color: black; 
+    color: white;
+}
+#directions{
+    text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+   padding: 15px;
+}
+#color-picker{
+    display: block;
+    padding: 15px;
+    margin: 0 auto;
+    font-size: 20px;
+}
+#color-picker:hover{
+    background-color: transparent;
+    color: white;
+}
